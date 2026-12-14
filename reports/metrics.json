@@ -1,0 +1,16 @@
+{
+  "train_rows": 480000,
+  "test_rows": 120000,
+  "accuracy": 0.8269,
+  "macro_f1": 0.6964,
+  "label_counts": {
+    "positive": 345564,
+    "negative": 218897,
+    "neutral": 35539
+  },
+  "accuracy_by_app": {
+    "DoorDash": 0.832,
+    "Grubhub": 0.812,
+    "Uber_Eats": 0.827
+  }
+}
