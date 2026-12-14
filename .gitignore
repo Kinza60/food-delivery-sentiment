@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+*.iml
+.venv/
+data/*
+!data/README.md
+models/
